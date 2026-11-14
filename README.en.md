@@ -34,7 +34,7 @@ A `rackplan` package with `modelo`, `dimensionamento`, `eletrica`, `termica`, `o
 
 ## Repository layout
 
-```
+```text
 rack-planner/
 ├── src/rackplan/    # modelo · dimensionamento · eletrica · termica · ocupacao · relatorio · aviso · cli
 ├── dados/
@@ -68,7 +68,7 @@ PYTHONPATH=src python -m pytest tests/   # 54 passed
 ## Known limitations
 
 - No liquid cooling (air only: exhaust temperature × airflow).
-- Fixed voltage (127/220 V) — configurable in YAML.
+- Fixed voltage (127/220 V), configurable in YAML.
 
 ## Development process
 
@@ -76,4 +76,4 @@ An individual project by Kelvin Oliveira, built with orchestrated AI agents and 
 
 ## License and author
 
-MIT — Copyright (c) 2026 Kelvin Rebelo de Oliveira. Author: [Kelvin Oliveira](https://github.com/KelvinOliveiraCode) · [Portfolio](https://kelvinoliveiracode.github.io/portfolio/)
+MIT. Copyright (c) 2026 Kelvin Rebelo de Oliveira. Author: [Kelvin Oliveira](https://github.com/KelvinOliveiraCode) · [Portfolio](https://kelvinoliveiracode.github.io/portfolio/)

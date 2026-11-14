@@ -34,7 +34,7 @@ Pacote `rackplan` com `modelo`, `dimensionamento`, `eletrica`, `termica`, `ocupa
 
 ## Estrutura
 
-```
+```text
 rack-planner/
 ├── src/rackplan/    # modelo · dimensionamento · eletrica · termica · ocupacao · relatorio · aviso · cli
 ├── dados/
@@ -68,7 +68,7 @@ PYTHONPATH=src python -m pytest tests/   # 54 passed
 ## Limitações
 
 - Sem refrigeração líquida (só ar: temperatura de saída × fluxo).
-- Tensão fixa (127/220V) — configurável no YAML.
+- Tensão fixa (127/220V), configurável no YAML.
 
 ## Processo de desenvolvimento
 
@@ -76,4 +76,4 @@ Projeto individual de Kelvin Oliveira, construído com agentes de IA orquestrado
 
 ## Licença e autor
 
-MIT — Copyright (c) 2026 Kelvin Rebelo de Oliveira. Autor: [Kelvin Oliveira](https://github.com/KelvinOliveiraCode) · [Portfólio](https://kelvinoliveiracode.github.io/portfolio/)
+MIT. Copyright (c) 2026 Kelvin Rebelo de Oliveira. Autor: [Kelvin Oliveira](https://github.com/KelvinOliveiraCode) · [Portfólio](https://kelvinoliveiracode.github.io/portfolio/)
